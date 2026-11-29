@@ -4684,3 +4684,8 @@ select {
     filter: none !important;
 }
 
+[data-netlify-badge],
+.netlify-badge {
+    display: none !important;
+}
+
