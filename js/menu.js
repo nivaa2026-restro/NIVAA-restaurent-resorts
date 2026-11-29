@@ -228,13 +228,13 @@ const menuItems = [
         category: "Main Course — Indian",
         name: "Nivaa Special Veg Thali",
         description: "Rice, Dal Makhni, Kadai Paneer, Mix Veg, Fresh Salad, Boondi Raita, Gulab Jamun, and 2 Tandoori Roti or Tawa Roti.",
-        image: ""
+        image: "https://res.cloudinary.com/uzhcoc7h/image/upload/v1795963764/WhatsApp_Image_2026-11-29_at_4.37.16_PM.jpg"
     },
     {
         category: "Main Course — Indian",
         name: "Nivaa Special Veg Thali (Deluxe)",
         description: "Jeera Rice, Dal Makhni, Paneer Pasanda, Mushroom Masala, Mix Veg, Fresh Salad, Boondi Raita, Gulab Jamun, and Naan or Garlic Naan.",
-        image: ""
+        image: "https://res.cloudinary.com/uzhcoc7h/image/upload/v1795963764/WhatsApp_Image_2026-11-29_at_4.37.16_PM.jpg"
     },
 
 
@@ -1218,13 +1218,14 @@ let currentModalItems = [];
 
 
 
+
 function createCard(item) {
 
     const imageName = item.name
         .replace(/[()&/+]/g, "")
         .replace(/\s+/g, "_");
 
-    const imageUrl = item.image || 
+    const imageUrl = item.image ||
         `https://res.cloudinary.com/uzhcoc7h/image/upload/f_auto,q_auto/${imageName}`;
 
     return `
@@ -1241,21 +1242,12 @@ function createCard(item) {
 
                 <h5>${item.name}</h5>
 
-                <div class="meta">
-
-                    <span class="price">
-                        ${item.price || "Price unavailable"}
-                    </span>
-
-                  
-
-                </div>
-
             </div>
 
         </div>
     `;
 }
+
 
 
 // MAIN PAGE PAR SIRF 4 CARDS
