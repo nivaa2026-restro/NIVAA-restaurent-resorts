@@ -4684,8 +4684,12 @@ select {
     filter: none !important;
 }
 
+<<<<<<< HEAD
 [data-netlify-badge],
 .netlify-badge {
     display: none !important;
 }
+=======
+
+>>>>>>> f53fc5e (updated website)
 
