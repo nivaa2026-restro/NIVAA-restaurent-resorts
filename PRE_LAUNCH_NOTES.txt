@@ -1,0 +1,39 @@
+NIVAA PROJECT - PRE-LAUNCH FIX NOTES
+
+SAFE FIXES APPLIED
+1. Removed leftover Git merge-conflict markers from css/style.css and sitemap.xml.
+2. Kept the existing Netlify badge hiding CSS rule.
+3. Removed the duplicate, unguarded clear-search click listener in js/menu.js. The guarded listener remains.
+4. Corrected the Receptions page filename casing in js/script.js for case-sensitive hosting.
+5. Corrected favicon MIME type and relative paths on pages that already referenced the favicon; added the same favicon to Career and booking pages.
+6. Added missing #gallery targets to the existing gallery sections without changing their visual markup or styling.
+7. Made the rooms popup close handler safe when popup elements are absent and corrected the dormant RoomBooking.html path to the existing booking.html file.
+8. Rebuilt sitemap.xml using the exact existing HTML filenames and added robots.txt.
+9. Re-encoded Career/README.txt as readable UTF-8.
+
+VALIDATION PERFORMED
+- JavaScript syntax check passed for js/*.js and Career/*.js.
+- HTML parser check passed for all HTML files.
+- sitemap.xml parsed successfully as XML.
+- No Git conflict markers remain.
+
+REMAINING ITEMS THAT CANNOT BE SAFELY REPAIRED WITHOUT THE ORIGINAL MEDIA/BRAND FILES
+The following referenced local image files are absent from the uploaded ZIP:
+- logoIcon.png (referenced by multiple pages; index.html references it too)
+- EventCelebration/Gemini_Generated_Image_exafiwexafiwexaf.png
+- Menu-Img/Dal Tadka with sides and spices.png
+- Menu-Img/Malai Cheesecake.avif
+- Menu-Img/Gharwala Veg Biryani.png
+- Menu-Img/Chocolate Halwa Brownie.png
+- Menu-Img/Kesar Kulfi Scoop.png
+
+These references were intentionally not replaced with unrelated images or newly invented branding because that would change the site's appearance/content. Supply the original files at these paths before launch, or approve specific replacements.
+
+MANUAL LIVE-SITE TESTS STILL REQUIRED
+- Test all pages on the actual hosting provider and domain.
+- Test WhatsApp links on a phone and desktop.
+- Check the live external Cloudinary images and third-party font/icon resources.
+- Review placeholder # links (including legal/social links) and add real destinations if those features are intended to be active.
+- Verify the final mobile and desktop appearance in a browser.
+
+This ZIP preserves the existing design and page content except for the safe path, conflict, metadata-file and null-safety corrections listed above. No visual redesign was performed.

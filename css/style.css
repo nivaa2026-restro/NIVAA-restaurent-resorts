@@ -4511,3 +4511,190 @@ select {
         font-size: 11px;
     }
 }
+
+
+
+/* MENU HERO IMAGE SLIDER */
+
+.menu-hero-slider {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.menu-hero-slider .menu-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.menu-hero-slider .menu-slide.active {
+    opacity: 1;
+}
+
+/* SLIDER DOTS */
+
+.menu-slider-dots {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.menu-slider-dots .menu-dot {
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-slider-dots .menu-dot.active {
+    background: #d4af37;
+    transform: scale(1.2);
+}
+
+
+
+
+/* ABOUT HERO IMAGE SLIDER */
+
+#hero {
+    position: relative;
+}
+
+.about-hero-slider {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.about-hero-slider .about-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.about-hero-slider .about-slide.active {
+    opacity: 1;
+}
+
+.about-slider-dots {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.about-slider-dots .about-dot {
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+
+.about-slider-dots .about-dot.active {
+    background: #d4af37;
+    transform: scale(1.2);
+}
+
+
+
+/* HOMEPAGE HERO SLIDER */
+
+#hero {
+    position: relative;
+}
+
+.home-hero-slider {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.home-hero-slider .home-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.home-hero-slider .home-slide.active {
+    opacity: 1;
+}
+
+.home-slider-dots {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 20;
+}
+
+.home-slider-dots .home-dot {
+    width: 11px;
+    height: 11px;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.home-slider-dots .home-dot.active {
+    background: #d4af37;
+    transform: scale(1.2);
+}
+
+
+.home-hero-slider .home-slide {
+    filter: none !important;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.home-hero-slider .home-slide.active {
+    opacity: 1;
+    filter: none !important;
+}
+
+[data-netlify-badge],
+.netlify-badge {
+    display: none !important;
+}
+
+
+
+/* NIVAA IMAGE PROTECTION */
+
+img {
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+}

@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="../assets/favilogo.jpg">
 
 </head>
 <body>
@@ -313,9 +314,6 @@
                         <li><a href="../pages/menu.html">Fine Dining</a></li>
                         <li><a href="../pages/rooms.html">Luxury Rooms</a></li>
                         <li><a href="../pages/swimmingPool.html">Swimming Pool</a></li>
-                        <li><a href="../EventCelebration/Hall-of-Honor.html">Party Hall</a></li>
-                        <li><a href="../pages/openLawn.html">Open Lawn</a></li>
-                        <li><a href="../pages/PrivateDining.html">Private Dining</a></li>
                     </ul>
                 </div>
 
@@ -359,6 +357,8 @@
         </div>
     </footer>
 
+    
+
     <script src="https://unpkg.com/lucide@latest"></script>
 
 <script>
@@ -377,11 +377,14 @@ window.addEventListener('load', function () {
     window.scrollTo(0, 0);
 });
 
+</script>
 
+<script>
+document.querySelectorAll('.event-card').forEach(card => {
+    card.style.pointerEvents = 'none';
+    card.style.cursor = 'default';
+});
 </script>
  
-
-
-
 </body>
 </html>

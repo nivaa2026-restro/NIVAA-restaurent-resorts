@@ -133,15 +133,13 @@ if (bookingForm) {
             });
         });
 
-        console.log('NIVA — Luxury Restaurant & Resort loaded successfully.');
+console.log('NIVA — Luxury Restaurant & Resort loaded successfully.');
 
+document.addEventListener("DOMContentLoaded", () => {
 
-
-
-
-
-     document.addEventListener("DOMContentLoaded", () => {
     const loader = document.getElementById("pageLoader");
+
+    if (!loader) return;
 
     setTimeout(() => {
         loader.classList.add("hide");
@@ -149,7 +147,9 @@ if (bookingForm) {
         setTimeout(() => {
             loader.remove();
         }, 400);
-    }, 800); // sirf 0.6 second
+
+    }, 800);
+
 });
 
 
@@ -327,7 +327,7 @@ document.querySelectorAll('.event-card').forEach((card, index) => {
         '../EventCelebration/Weeding.html',
         '../EventCelebration/Birthday.html',
         '../EventCelebration/Seminars.html',
-        '../EventCelebration/Receptions.html',
+        '../EventCelebration/receptions.html',
         '../EventCelebration/Engagements.html',
         '../EventCelebration/Hall-of-Honor.html'
     ];
@@ -498,4 +498,53 @@ if (dot && glow) {
 
 
 
+// TEMPORARILY DISABLE FOOTER SERVICE LINKS
+document.addEventListener("DOMContentLoaded", function () {
 
+    const disabledLinks = document.querySelectorAll(
+        // 'a[href*="swimmingPool.html"],' +
+        'a[href*="Hall-of-Honor.html"],' +
+        'a[href*="openLawn.html"],' +
+        'a[href*="PrivateDining.html"]'
+    );
+
+    disabledLinks.forEach(link => {
+        link.addEventListener("click", function (e) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+        }, true);
+
+        link.style.pointerEvents = "none";
+        link.style.cursor = "default";
+        link.setAttribute("aria-disabled", "true");
+        link.setAttribute("tabindex", "-1");
+    });
+
+});
+
+
+
+/* =====================================
+   NIVAA IMAGE PROTECTION
+===================================== */
+
+// Images पर right-click disable
+document.addEventListener("contextmenu", function (e) {
+    if (e.target.closest("img")) {
+        e.preventDefault();
+    }
+});
+
+// Images को drag करने से रोकना
+document.addEventListener("dragstart", function (e) {
+    if (e.target.closest("img")) {
+        e.preventDefault();
+    }
+});
+
+// Images को select करने से रोकना
+document.addEventListener("selectstart", function (e) {
+    if (e.target.closest("img")) {
+        e.preventDefault();
+    }
+});

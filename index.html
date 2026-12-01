@@ -18,8 +18,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+<!-- NIVAA Website Favicon -->
+<link rel="icon" type="image/jpeg" href="assets/favilogo.jpg">
 </head>
+
      <div class="page-loader" id="pageLoader">
     <div class="loader-content">
         <h1 class="loader-text">NIVAA</h1>
@@ -64,9 +66,32 @@
     HERO
     ============================================ -->
     <section class="hero" id="hero">
-        <div class="hero-bg">
+        <!-- <div class="hero-bg">
             <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787108940/HomeHero.webp" fetchpriority="high" alt="Hero Background Image" class="placeholder" onerror="this.outerHTML='<div class=\'placeholder\' style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#141414;color:rgba(255,255,255,0.08);font-size:14px;letter-spacing:2px;text-transform:uppercase;font-family:Inter,sans-serif;\'>Hero Background Image</div>'">
-        </div>
+        </div> -->
+
+        <div class="hero-bg home-hero-slider">
+
+    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795941374/file_00000000a97c8211b73c076f11c94b45.png"
+         class="home-slide active"
+         fetchpriority="high"
+         alt="NIVAA Restaurant">
+
+    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795941582/file_0000000023048211af3c2ae3fedfc2d2.png"
+         class="home-slide"
+         alt="NIVAA Luxury Dining">
+
+    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795941376/file_00000000f4148211a0f4971a9dce3f59.png"
+         class="home-slide"
+         alt="NIVAA Resort">
+
+</div>
+
+<div class="home-slider-dots">
+    <button class="home-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button class="home-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button class="home-dot" data-slide="2" aria-label="Slide 3"></button>
+</div>
         <div class="hero-overlay"></div>
 
         <div class="container">
@@ -131,72 +156,6 @@
         </div>
     </section>
 
-    <section>
-        <!-- Feature Cards -->
-
-        <div class="features-grid">
-            <a href="pages/menu.html" class="feature-card">
-                <div class="placeholder-sm">
-                    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787065035/MenuHero.webp"  loading="lazy"
-  decoding="async" alt="Restaurant Image" onerror="this.outerHTML='<span style=\'font-size:10px;color:rgba(255,255,255,0.08);letter-spacing:1px;text-transform:uppercase;\'>Restaurant Image</span>'">
-                </div>
-                <div class="icon-wrap"><i class="fas fa-utensils"></i></div>
-                <h4>Restaurant</h4>
-                <p>Multi-course fine dining</p>
-            </a>
-            <a href="pages/rooms.html" class="feature-card">
-                <div class="placeholder-sm">
-                    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787073257/Roomshero.webp"  loading="lazy"
-  decoding="async" alt="Luxury Rooms Image" onerror="this.outerHTML='<span style=\'font-size:10px;color:rgba(255,255,255,0.08);letter-spacing:1px;text-transform:uppercase;\'>Luxury Rooms Image</span>'">
-                </div>
-                <div class="icon-wrap"><i class="fas fa-bed"></i></div>
-                <h4>Luxury Rooms</h4>
-                <p>Comfort meets elegance</p>
-            </a>
-            <a href="pages/swimmingPool.html" class="feature-card">
-                <div class="placeholder-sm">
-                    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787224817/pool_jwjl4p.webp"  loading="lazy"
-  decoding="async" alt="Swimming Pool Image" onerror="this.outerHTML='<span style=\'font-size:10px;color:rgba(255,255,255,0.08);letter-spacing:1px;text-transform:uppercase;\'>Swimming Pool Image</span>'">
-                </div>
-                <div class="icon-wrap"><i class="fas fa-swimmer"></i></div>
-                <h4>Swimming Pool</h4>
-                <p>Retreat &amp; unwind</p>
-            </a>
-            <a href="EventCelebration/Hall-of-Honor.html" class="feature-card">
-                <div class="placeholder-sm">
-                    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787139348/partyHall.webp" loading="lazy"
-  decoding="async" alt="Party Hall Image" onerror="this.outerHTML='<span style=\'font-size:10px;color:rgba(255,255,255,0.08);letter-spacing:1px;text-transform:uppercase;\'>Party Hall Image</span>'">
-                </div>
-                <div class="icon-wrap"><i class="fas fa-glass-cheers"></i></div>
-                <h4>Party Hall</h4>
-                <p>Celebrate in style</p>
-            </a>
-            <a href="pages/openLawn.html" class="feature-card">
-                <div class="placeholder-sm">
-                    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787224818/open_lawn.webp"  loading="lazy"
-  decoding="async" alt="Open Lawn Image" onerror="this.outerHTML='<span style=\'font-size:10px;color:rgba(255,255,255,0.08);letter-spacing:1px;text-transform:uppercase;\'>Open Lawn Image</span>'">
-                </div>
-                <div class="icon-wrap"><i class="fas fa-tree"></i></div>
-                <h4>Open Lawn</h4>
-                <p>Perfect for gatherings</p>
-            </a>
-  <a href="pages/PrivateDining.html" class="feature-card">
-    <div class="placeholder-sm">
-        <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787224816/private-dining_zxbyem.webp"
-             loading="lazy"
-             decoding="async"
-             alt="Private Dining Image"
-             onerror="this.outerHTML='<span style=\'font-size:10px;color:rgba(255,255,255,0.08);letter-spacing:1px;text-transform:uppercase;\'>Private Dining Image</span>'">
-    </div>
-
-    <div class="icon-wrap">
-        <i class="fas fa-crown"></i>
-    </div>
-
-    <h4>Private Dining</h4>
-    <p>Exclusivity redefined</p>
-</a>
-    </section>
 
     <!-- ============================================
     ABOUT US
@@ -237,14 +196,11 @@
 
                     <div class="chef-stats">
                         <div class="stat">
-                            <h3>15+</h3>
+                            <h3>30+</h3>
                             <p>Years of Experience</p>
                         </div>
 
-                        <div class="stat">
-                            <h3>200+</h3>
-                            <p>Signature Dishes</p>
-                        </div>
+                        
 
                         <div class="stat">
                             <h3>50K+</h3>
@@ -304,9 +260,6 @@
 
                         <h4>Palak Patta Chaat</h4>
 
-                        <div class="meta">
-                            <span class="price">₹270</span>
-                        </div>
 
                     </div>
 
@@ -322,9 +275,7 @@
 
                         <h4>Kamal Kakdi Chaat</h4>
 
-                        <div class="meta">
-                            <span class="price">₹290</span>
-                        </div>
+                        
 
                     </div>
 
@@ -340,9 +291,7 @@
 
                         <h4>Honey Chilli Lotus Stem</h4>
 
-                        <div class="meta">
-                            <span class="price">₹320</span>
-                        </div>
+                       
 
                     </div>
 
@@ -358,9 +307,7 @@
 
                         <h4>Dahi Ke Sholay</h4>
 
-                        <div class="meta">
-                            <span class="price">₹360</span>
-                        </div>
+                        
 
                     </div>
 
@@ -487,7 +434,7 @@
 
                 <div class="about-img-main">
                     <img
-                        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787108940/nivaaExperience.webp"
+                        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795941374/file_00000000a97c8211b73c076f11c94b45.png"
                         alt="Nivaa Restaurant"
                         loading="lazy"
                     >
@@ -498,7 +445,7 @@
 
                 <div class="about-img-small">
                     <img
-                        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787108936/NivaaExper3.webp"
+                        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795964709/WhatsApp_Image_2026-11-29_at_3.24.13_PM_1.webp"
                         alt="Nivaa Food"
                         loading="lazy"
                     >
@@ -509,7 +456,7 @@
 
                 <div class="about-img-small">
                     <img
-                        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787108940/HomeHero.webp"
+                        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795965061/_GEN9201.webp"
                         alt="Nivaa Dining"
                         loading="lazy"
                     >
@@ -560,7 +507,7 @@
                     </div>
                     <div class="body">
                         <h4>Deluxe Room</h4>
-                        <div class="price">₹3,999 <small>/ Night</small></div>
+                        
                         <div class="amenities">
                             <span><i class="fas fa-user"></i> 2 Guest</span>
                             <span><i class="fas fa-bed"></i> 1 King Bed</span>
@@ -575,7 +522,7 @@
                     </div>
                     <div class="body">
                         <h4>Premium Suite</h4>
-                        <div class="price">₹5,999 <small>/ Night</small></div>
+                        
                         <div class="amenities">
                             <span><i class="fas fa-user"></i> 2 Guest</span>
                             <span><i class="fas fa-bed"></i> 1 King Bed</span>
@@ -643,9 +590,6 @@
                         <li><a href="./pages/menu.html">Fine Dining</a></li>
                         <li><a href="./pages/rooms.html">Luxury Rooms</a></li>
                         <li><a href="./pages/swimmingPool.html">Swimming Pool</a></li>
-                        <li><a href="./EventCelebration/Hall-of-Honor.html">Party Hall</a></li>
-                        <li><a href="./pages/openLawn.html">Open Lawn</a></li>
-                        <li><a href="./pages/PrivateDining.html">Private Dining</a></li>
                     </ul>
                 </div>
 
@@ -737,7 +681,6 @@
                 <div class="signature-modal-bottom">
                     <div class="signature-modal-price-wrap">
                         <div class="signature-modal-price" id="signatureModalPrice"></div>
-                        <small>(Taxes extra)</small>
                     </div>
                 </div>
 
@@ -794,24 +737,53 @@
 
 </div>
 
-
-    
-
-
-     
-
- 
-
-
-    
-
-    <script src="https://unpkg.com/lucide@latest"></script>
+ <script src="https://unpkg.com/lucide@latest"></script>
 
 <script>
     lucide.createIcons();
 </script>
     <script src="js/menu.js"></script>
 <script src="js/script.js"></script>
+</script>
+
+
+<script>
+(function () {
+    const slides = document.querySelectorAll(".home-slide");
+    const dots = document.querySelectorAll(".home-dot");
+
+    if (!slides.length || !dots.length) return;
+
+    let currentSlide = 0;
+    let sliderInterval;
+
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove("active"));
+        dots.forEach(dot => dot.classList.remove("active"));
+
+        slides[index].classList.add("active");
+        dots[index].classList.add("active");
+
+        currentSlide = index;
+    }
+
+    function startSlider() {
+        clearInterval(sliderInterval);
+
+        sliderInterval = setInterval(() => {
+            showSlide((currentSlide + 1) % slides.length);
+        }, 4000);
+    }
+
+    dots.forEach((dot, index) => {
+        dot.addEventListener("click", () => {
+            showSlide(index);
+            startSlider();
+        });
+    });
+
+    startSlider();
+})();
 </script>
 
 </body>

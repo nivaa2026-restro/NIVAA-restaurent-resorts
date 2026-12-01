@@ -26,9 +26,17 @@
 html{scroll-behavior:smooth;scroll-padding-top:100px}
 @media(max-width:768px){.menu-category-dropdown{width:100%}.menu-category-list{position:static;width:100%;margin-top:8px;box-shadow:none}.menu-category-toggle{justify-content:center}}
 </style>
+<link rel="icon" type="image/jpeg" href="../assets/favilogo.jpg">
 
 </head>
+     <div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+        <h1 class="loader-text">NIVAA</h1>
+    </div>
+</div>
 <body>
+
+    
     <!-- ponter hovver effect -->
     <div class="cursor-dot"></div>
    <div class="cursor-glow"></div>
@@ -94,9 +102,38 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
     HERO
     ============================================ -->
       <section class="hero hero--heighht" id="hero">
-        <div class="hero-bg">
+        <!-- <div class="hero-bg">
             <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787065035/MenuHero.webp" fetchpriority="high" alt="Hero Background Image" class="placeholder" onerror="this.outerHTML='<div class=\'placeholder\' style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#141414;color:rgba(255,255,255,0.08);font-size:14px;letter-spacing:2px;text-transform:uppercase;font-family:Inter,sans-serif;\'>Hero Background Image</div>'">
-        </div>
+        </div> -->
+
+<div class="hero-bg menu-hero-slider">
+
+    <img
+        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795935512/1_hero_menu.webp"
+        class="placeholder menu-slide active"
+        alt="NIVAA Restaurant Menu"
+    >
+
+    <img
+        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795936341/2_hero_menu.webp"
+        class="placeholder menu-slide"
+        alt="NIVAA Restaurant Food"
+    >
+
+    <img
+        src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795935514/3_hero_menu.webp"
+        class="placeholder menu-slide"
+        alt="NIVAA Restaurant Dining"
+    >
+
+</div>
+
+<div class="menu-slider-dots">
+    <button class="menu-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button class="menu-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button class="menu-dot" data-slide="2" aria-label="Slide 3"></button>
+</div>
+
         <div class="hero-overlay"></div>
 
         <div class="container">
@@ -116,7 +153,7 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
               <!-- ==============SEARCH BAR=============================================-->
 
      <!-- GLOBAL MENU SEARCH -->
-      <section>
+      <section id="menu">
 <div class="menu-page-search">
     <i class="fas fa-search"></i>
 
@@ -689,9 +726,7 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
                         <li><a href="../pages/menu.html">Fine Dining</a></li>
                         <li><a href="../pages/rooms.html">Luxury Rooms</a></li>
                         <li><a href="../pages/swimmingPool.html">Swimming Pool</a></li>
-                        <li><a href="../EventCelebration/Hall-of-Honor.html">Party Hall</a></li>
-                        <li><a href="../pages/openLawn.html">Open Lawn</a></li>
-                        <li><a href="../pages/PrivateDining.html">Private Dining</a></li>
+                        
                     </ul>
                 </div>
 
@@ -820,6 +855,49 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
         }
     });
 })();
+
+
+
+
+
+(function () {
+    const slides = document.querySelectorAll(".menu-slide");
+    const dots = document.querySelectorAll(".menu-dot");
+
+    if (!slides.length || !dots.length) return;
+
+    let currentSlide = 0;
+    let sliderInterval;
+
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove("active"));
+        dots.forEach(dot => dot.classList.remove("active"));
+
+        slides[index].classList.add("active");
+        dots[index].classList.add("active");
+
+        currentSlide = index;
+    }
+
+    function startSlider() {
+        clearInterval(sliderInterval);
+
+        sliderInterval = setInterval(() => {
+            let nextSlide = (currentSlide + 1) % slides.length;
+            showSlide(nextSlide);
+        }, 4000);
+    }
+
+    dots.forEach((dot, index) => {
+        dot.addEventListener("click", () => {
+            showSlide(index);
+            startSlider();
+        });
+    });
+
+    startSlider();
+})();
+
 </script>
 
 </body>

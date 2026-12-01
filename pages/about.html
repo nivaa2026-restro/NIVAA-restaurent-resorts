@@ -21,6 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- ------------------------------------------------ -->
+<link rel="icon" type="image/jpeg" href="../assets/favilogo.jpg">
 
 
 </head>
@@ -63,9 +64,32 @@
     HERO
     ============================================ -->
     <section class="hero hero--heighht" id="hero">
-        <div class="hero-bg">
+        <!-- <div class="hero-bg">
             <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787073643/AboutUs.webp" fetchpriority="high" alt="Hero Background Image" class="placeholder" onerror="this.outerHTML='<div class=\'placeholder\' style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#141414;color:rgba(255,255,255,0.08);font-size:14px;letter-spacing:2px;text-transform:uppercase;font-family:Inter,sans-serif;\'>Hero Background Image</div>'">
-        </div>
+        </div> -->
+
+
+        <div class="hero-bg about-hero-slider">
+
+    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795938214/Gemini_Generated_Image_7hb57o7hb57o7hb5.webp"
+         class="about-slide active"
+         alt="NIVAA About Us">
+
+    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795938520/_GEN9440.webp"
+         class="about-slide"
+         alt="NIVAA Restaurant">
+
+    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795937808/_GEN9188.webp"
+         class="about-slide"
+         alt="NIVAA Resort">
+
+</div>
+
+<div class="about-slider-dots">
+    <button class="about-dot active" data-slide="0"></button>
+    <button class="about-dot" data-slide="1"></button>
+    <button class="about-dot" data-slide="2"></button>
+</div>
         <div class="hero-overlay"></div>
 
         <div class="container">
@@ -266,13 +290,13 @@
                 <!-- Left Image -->
                 <div class="chef-image">
 
-                    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1787109811/Chef.webp"  loading="lazy"
+                    <img src="https://res.cloudinary.com/uzhcoc7h/image/upload/v1795936907/THE_ART_OF_CUISINE.png"  loading="lazy"
   decoding="async" alt="Chef Image" onerror="this.outerHTML='<span>Chef Image</span>'">
 
                     <!-- Overlay Text -->
                     <div class="chef-overlay">
                         <h4>Executive Chef</h4>
-                        <p>15+ Years of Culinary Excellence</p>
+                        <p>30+ Years of Culinary Excellence</p>
                     </div>
 
                 </div>
@@ -290,20 +314,15 @@
                         and a passion for perfection.
                     </p>
 
-                    <div class="chef-signature">
-                        — Chef Ronald Aprea
-                    </div>
+                    
 
                     <div class="chef-stats">
                         <div class="stat">
-                            <h3>15+</h3>
+                            <h3>30+</h3>
                             <p>Years of Experience</p>
                         </div>
 
-                        <div class="stat">
-                            <h3>200+</h3>
-                            <p>Signature Dishes</p>
-                        </div>
+                        
 
                         <div class="stat">
                             <h3>50K+</h3>
@@ -380,9 +399,6 @@
                         <li><a href="../pages/menu.html">Fine Dining</a></li>
                         <li><a href="../pages/rooms.html">Luxury Rooms</a></li>
                         <li><a href="../pages/swimmingPool.html">Swimming Pool</a></li>
-                        <li><a href="../EventCelebration/Hall-of-Honor.html">Party Hall</a></li>
-                        <li><a href="../pages/openLawn.html">Open Lawn</a></li>
-                        <li><a href="../pages/PrivateDining.html">Private Dining</a></li>
                     </ul>
                 </div>
 
@@ -433,6 +449,44 @@
 </script>
     <script src="../js/script.js"></script>
     <script src="../js/menu.js"></script>
+    <script>
+(function () {
+    const slides = document.querySelectorAll(".about-slide");
+    const dots = document.querySelectorAll(".about-dot");
 
+    if (!slides.length || !dots.length) return;
+
+    let currentSlide = 0;
+    let sliderInterval;
+
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove("active"));
+        dots.forEach(dot => dot.classList.remove("active"));
+
+        slides[index].classList.add("active");
+        dots[index].classList.add("active");
+
+        currentSlide = index;
+    }
+
+    function startSlider() {
+        clearInterval(sliderInterval);
+
+        sliderInterval = setInterval(() => {
+            let next = (currentSlide + 1) % slides.length;
+            showSlide(next);
+        }, 4000);
+    }
+
+    dots.forEach((dot, index) => {
+        dot.addEventListener("click", () => {
+            showSlide(index);
+            startSlider();
+        });
+    });
+
+    startSlider();
+})();
+</script>
 </body>
 </html>

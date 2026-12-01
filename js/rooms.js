@@ -10,6 +10,8 @@ document.addEventListener("DOMContentLoaded", function () {
     if (viewAllRooms) {
         viewAllRooms.addEventListener("click", function () {
 
+            if (!roomsModal) return;
+
             roomsModal.classList.add("nivaa-show");
 
             document.body.classList.add("nivaa-room-popup-open");
@@ -21,7 +23,7 @@ document.addEventListener("DOMContentLoaded", function () {
     /* CLOSE POPUP */
     function closeRoomPopup() {
 
-        roomsModal.classList.remove("nivaa-show");
+        if (roomsModal) roomsModal.classList.remove("nivaa-show");
 
         document.body.classList.remove("nivaa-room-popup-open");
 
@@ -87,7 +89,7 @@ document.addEventListener("DOMContentLoaded", function () {
             localStorage.setItem("selectedRoom", roomName);
             localStorage.setItem("selectedRoomPrice", roomPrice);
 
-            window.location.href = "../Whatsappformsubmit/RoomBooking.html";
+            window.location.href = "../Whatsappformsubmit/booking.html";
 
         });
 
